@@ -33,16 +33,6 @@ NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION=your_code_here
 4. Submit `https://annyflow.vercel.app/sitemap.xml` in Search Console.
 5. Optional free form delivery: create a [Web3Forms](https://web3forms.com) access key and set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`.
 
-## Contact and social handles
-
-Public handles are set in `.env.local`:
-
-- Email: `mercyanny2020@gmail.com`
-- Telegram: [@siptrunkinng](https://t.me/siptrunkinng)
-- Discord username: `cloudof9` (click copies username)
-- WhatsApp: set `NEXT_PUBLIC_WHATSAPP` (digits + country code)
-- Booking: `NEXT_PUBLIC_BOOKING_URL` (Cal.com free plan works)
-
 ## Content routes
 
 - `/` Home
@@ -52,7 +42,7 @@ Public handles are set in `.env.local`:
 - `/guides` and `/guides/[slug]`
 - `/about`
 - `/contact`
-- `/llms.txt` and `/ai.txt` for AI crawlers
+- `/llms.txt`
 
 ## Scripts
 
